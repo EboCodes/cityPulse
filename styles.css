@@ -43,7 +43,7 @@ a { color: inherit; }
 .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.85) 10%, rgba(0,0,0,0.15) 70%); }
 .hero-copy { position: relative; z-index: 1; padding: 0 var(--gutter) clamp(28px, 5vh, 56px); width: 100%; }
 .hero h1 {
-  font: 900 clamp(84px, 17vw, 300px)/0.82 var(--poster);
+  font: 900 clamp(60px, 17vw, 300px)/0.82 var(--poster);
   text-transform: uppercase; letter-spacing: -0.01em;
   margin-bottom: 18px;
 }
@@ -54,7 +54,7 @@ a { color: inherit; }
 
 /* Running order */
 .night { padding: var(--gap) var(--gutter) 0; }
-.night h2, .tickets h2 { font: 900 clamp(56px, 9vw, 150px)/0.85 var(--poster); text-transform: uppercase; margin-bottom: clamp(32px, 5vw, 64px); }
+.night h2, .tickets h2 { font: 900 clamp(44px, 9vw, 150px)/0.85 var(--poster); text-transform: uppercase; margin-bottom: clamp(32px, 5vw, 64px); }
 .slot {
   display: grid; grid-template-columns: 3fr 4fr 5fr; gap: var(--gutter); align-items: center;
   padding: clamp(24px, 3vw, 40px) 0;
@@ -155,7 +155,7 @@ a { color: inherit; }
 
 /* Footer */
 .end { padding: var(--gap) var(--gutter) var(--gutter); }
-.end-mark { font: 900 clamp(90px, 22vw, 400px)/0.78 var(--poster); text-transform: uppercase; color: var(--acid); margin-bottom: 24px; }
+.end-mark { font: 900 clamp(60px, 22vw, 400px)/0.78 var(--poster); text-transform: uppercase; color: var(--acid); margin-bottom: 24px; }
 .end p:last-child { color: var(--grey); }
 
 /* Entrance */
@@ -170,6 +170,7 @@ a { color: inherit; }
 
 @media (max-width: 860px) {
   .bar nav a:not(.bar-action) { display: none; }
+  .tickets > * { min-width: 0; }
   .slot { grid-template-columns: 1fr; gap: 12px; }
   .slot img { order: -1; }
   .tickets { grid-template-columns: 1fr; }
@@ -177,4 +178,15 @@ a { color: inherit; }
   .stub { transform: none; }
   .stub.bump { transform: translateY(-4px); }
   .fields { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 400px) {
+  .wordmark { font-size: 24px; }
+  .bar-action { padding: 10px 12px; font-size: 16px; }
+  .stub { grid-template-columns: 1fr 96px; }
+  .stub-main { padding: 20px 16px; }
+  .stub-tier { font-size: 48px; }
+  .tier { padding: 14px 16px; }
+  .tier-name { font-size: 28px; }
+  .tier-price { font-size: 24px; }
 }
