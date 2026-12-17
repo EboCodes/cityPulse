@@ -153,10 +153,14 @@ a { color: inherit; }
 .stub-qty { font: 900 72px/0.85 var(--poster); }
 .stub-total { font: 700 20px/1 var(--poster); }
 
-/* Footer */
-.end { padding: var(--gap) var(--gutter) var(--gutter); }
-.end-mark { font: 900 clamp(60px, 22vw, 400px)/0.78 var(--poster); text-transform: uppercase; color: var(--acid); margin-bottom: 24px; }
-.end p:last-child { color: var(--grey); }
+/* Footer: the ticket's admit line */
+.end { padding: clamp(56px, 8vw, 110px) var(--gutter) var(--gutter); }
+.end-admit { display: flex; flex-wrap: wrap; gap: 0; border: 3px solid var(--acid); }
+.end-admit span { flex: 1 1 auto; padding: 18px 22px; font: 900 clamp(26px, 3.4vw, 52px)/1 var(--poster); text-transform: uppercase; color: var(--acid); }
+.end-admit span + span { border-left: 3px dashed var(--acid); }
+.end-small { margin-top: 18px; color: var(--grey); }
+.end-small a { color: var(--paper); text-underline-offset: 4px; }
+@media (max-width: 640px) { .end-admit span { flex-basis: 100%; } .end-admit span + span { border-left: 0; border-top: 3px dashed var(--acid); } }
 
 /* Entrance */
 .js .rise { opacity: 0; transform: translateY(24px); transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); }
