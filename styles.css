@@ -194,3 +194,9 @@ a { color: inherit; }
   .tier-name { font-size: 28px; }
   .tier-price { font-size: 24px; }
 }
+
+/* Header v2: a pulse line in the logo; the date next to the tickets */
+.pulse-mark { display: inline-flex; align-items: center; gap: 4px; }
+.pulse-mark svg { width: 40px; height: 18px; color: var(--acid); }
+.bar-date { font: 700 17px/1 var(--poster); text-transform: uppercase; color: var(--acid); border: 2px solid var(--acid); padding: 10px 12px; }
+@media (max-width: 860px) { .bar-date { display: none; } }
